@@ -1,0 +1,132 @@
+/* === ESTILO PROFESIONAL — HOTEL DIVINO (ADMINLTE 4) === */
+
+:root {
+    --hd-navy: #0f294a;
+    --hd-navy-soft: #1e3a5f;
+    --hd-accent: #2563eb;
+    --hd-bg: #f4f6f9;
+    --hd-surface: #ffffff;
+    --hd-border: #e2e8f0;
+    --hd-text: #1e293b;
+    --hd-muted: #64748b;
+}
+
+body {
+    background-color: var(--hd-bg);
+    color: var(--hd-text);
+}
+
+/* Barra lateral profesional */
+.app-sidebar {
+    background-color: var(--hd-navy) !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.sidebar-brand {
+    background-color: #0b1f38 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.sidebar-brand .brand-text {
+    color: #ffffff !important;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+.sidebar-menu .nav-header {
+    color: #94a3b8 !important;
+    font-size: 0.72rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: 0.85rem;
+}
+
+.sidebar-menu .nav-link {
+    color: #cbd5e1 !important;
+    border-radius: 6px;
+    margin: 2px 10px;
+    padding: 0.55rem 0.85rem;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-menu .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    color: #ffffff !important;
+}
+
+.sidebar-menu .nav-link.active {
+    background-color: var(--hd-accent) !important;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* Barra superior limpia */
+.app-header {
+    background-color: var(--hd-surface) !important;
+    border-bottom: 1px solid var(--hd-border) !important;
+    box-shadow: 0 1px 4px rgba(15, 41, 74, 0.04) !important;
+}
+
+.app-header .nav-link {
+    color: var(--hd-text) !important;
+}
+
+/* Encabezado de página */
+.content-header h1,
+.app-content-header h1 {
+    font-size: 1.55rem !important;
+    font-weight: 700 !important;
+    color: var(--hd-navy) !important;
+    letter-spacing: -0.015em;
+}
+
+/* Cabecera del panel principal */
+.hotel-hero {
+    background-color: var(--hd-surface);
+    color: var(--hd-text);
+    border: 1px solid var(--hd-border);
+    border-left: 4px solid var(--hd-navy);
+    border-radius: 10px;
+}
+
+.hotel-role-badge {
+    background-color: #eff6ff;
+    color: var(--hd-accent);
+    border: 1px solid #bfdbfe;
+    font-weight: 600;
+    font-size: 0.75rem;
+}
+
+/* Tarjetas de indicadores y contenedores */
+.kpi-card,
+.card {
+    background-color: var(--hd-surface);
+    border: 1px solid var(--hd-border) !important;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(15, 41, 74, 0.04);
+}
+
+.kpi-number {
+    font-size: 1.9rem;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.table thead th {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--hd-muted);
+    font-weight: 700;
+    border-bottom-width: 1px;
+}
+
+/* Ocultar íconos vacíos o círculos sobrantes junto a emojis en el menú lateral */
+.app-sidebar .nav-icon,
+.nav-sidebar .nav-icon,
+.sidebar-menu .nav-icon {
+    display: none !important;
+    width: 0 !important;
+    margin-right: 0 !important;
+}
